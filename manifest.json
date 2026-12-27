@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "CatPop 猫口普查",
+  "version": "1.3.1",
+  "description": "全浏览器统一计时，猫咪提醒、白名单、实时状态与调试日志。",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "cats/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "config.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CatPop 猫口普查"
+  },
+  "icons": {
+    "16": "icons/cat16.png",
+    "48": "icons/cat48.png",
+    "128": "icons/cat128.png"
+  }
+}

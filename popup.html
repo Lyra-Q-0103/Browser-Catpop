@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CatPop</title><link rel="stylesheet" href="popup.css"></head>
+<body><header><img class="brand" src="icons/cat48.png" alt=""><div><h1>猫口普查</h1><p>CatPop v1.3.1</p></div><span id="dot" class="dot"></span></header>
+<main><section class="meter"><div class="meter-head"><span id="status">正在连接后台…</span><span id="percent">—</span></div>
+<div class="time" id="time">--:-- <small>/ 10:00</small></div><div class="track" role="progressbar" aria-label="计时进度" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div><div class="sub" id="remaining">等待计时状态</div></section>
+<button class="primary" id="summon">🐈 手动召唤猫咪</button>
+<div class="actions"><button id="pause">暂停计时</button><button id="reset">清零</button></div>
+<p id="notice" aria-live="polite"></p>
+<details id="logsPanel"><summary>调试日志 <span id="logCount"></span></summary><div class="log-actions"><button id="copy">复制日志</button><button id="clearLogs">清空日志</button></div><pre id="logs">等待后台连接</pre></details>
+<footer>白名单、非前台页面不计时。</footer></main><script src="popup.js"></script></body></html>
