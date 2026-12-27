@@ -1,5 +1,6 @@
 # Browser-Catpop
 You are so obsessed with browsing that you need a cat.
+
 【计时规则】
 默认 600 秒。全浏览器共用一份累计值，只有当前前台浏览器窗口的活动 HTTP/HTTPS 网页计时。
 点击网页内的工具按钮或 Edge 工具栏不再依赖 document.hasFocus()。打开 CatPop 控制面板时，面板与网页共享后台计时，关闭面板后由网页接续；两者不会重复计时。
