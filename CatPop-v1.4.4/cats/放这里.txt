@@ -1,0 +1,4 @@
+把照片放进 cats 文件夹顶层。新增自定义文件名后打开一次工具栏面板，刷新本地图库索引。
+也可在 index.json 中填写文件名数组，如 ["我的猫.jpg"]。cat1.jpg 至 cat30.jpg 继续自动可用。
+支持 JPG、JPEG、PNG、WebP、GIF、AVIF 和 BMP。
+本地图片不上传，原文件保持原样。

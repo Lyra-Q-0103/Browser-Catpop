@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "CatPop 猫口普查",
+  "version": "1.4.4",
+  "version_name": "1.4.4 Security & Privacy Update",
+  "minimum_chrome_version": "106",
+  "description": "全浏览器统一计时，猫咪提醒、白名单、实时状态与调试日志。",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "optional_host_permissions": [
+    "https://cataas.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; object-src 'none'; style-src 'self'; img-src 'self'; connect-src 'self' https://cataas.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none';"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "exclude_matches": [
+        "*://*.accounts.google.com/*",
+        "*://*.mail.google.com/*",
+        "*://*.outlook.live.com/*",
+        "*://*.outlook.office.com/*",
+        "*://*.outlook.office365.com/*",
+        "*://*.login.live.com/*",
+        "*://*.login.microsoftonline.com/*",
+        "*://*.appleid.apple.com/*",
+        "*://*.idmsa.apple.com/*",
+        "*://*.icloud.com/*",
+        "*://*.paypal.com/*",
+        "*://*.alipay.com/*"
+      ],
+      "all_frames": false,
+      "js": [
+        "config.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CatPop 猫口普查"
+  },
+  "icons": {
+    "16": "icons/cat16.png",
+    "48": "icons/cat48.png",
+    "128": "icons/cat128.png"
+  }
+}

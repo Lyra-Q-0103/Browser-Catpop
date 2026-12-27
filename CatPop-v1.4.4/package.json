@@ -1,0 +1,19 @@
+{
+  "name": "browser-catpop",
+  "version": "1.4.4",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^22.13.0 || >=24" },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run --pool=threads",
+    "test:e2e": "playwright test",
+    "test:baseline": "node --test --test-isolation=none tests/baseline-v131.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "vitest": "4.1.12"
+  }
+}
