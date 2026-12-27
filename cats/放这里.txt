@@ -1,0 +1,3 @@
+把旧版 cats 文件夹里的照片复制到这里，命名 cat1.jpg、cat2.jpg……cat30.jpg。
+无需放满 30 张；缺失的编号会自动跳过。
+如果你有超过 30 张图片，修改 config.js 的 LOCAL_MAX。
