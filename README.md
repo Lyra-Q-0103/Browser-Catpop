@@ -2,7 +2,8 @@
 You are so obsessed with browsing that you need a cat.
 
 【计时规则】
-默认 600 秒。全浏览器共用一份累计值，只有当前前台浏览器窗口的活动 HTTP/HTTPS 网页计时。
+我目前卡的是10分钟（600s），可在config文件修改threshold。
+全浏览器共用一份累计值，只有当前前台浏览器窗口的活动 HTTP/HTTPS 网页计时。
 点击网页内的工具按钮或 Edge 工具栏不再依赖 document.hasFocus()。打开 CatPop 控制面板时，面板与网页共享后台计时，关闭面板后由网页接续；两者不会重复计时。
 切换标签页不会用旧计时覆盖新计时；关闭浏览器不会清零，也不会计算关闭期间的时间。
 计时依赖可见网页每秒发送心跳，长时间休眠、浏览器冻结不补算。
@@ -13,7 +14,7 @@ You are so obsessed with browsing that you need a cat.
 浏览器内部页面、受保护的扩展商店等页面不能注入，手动召唤前请打开普通网页。
 
 【调试】
-点工具栏猫咪图标 -> 调试日志，最近160条日志保存在本地，可复制或清空。
+点工具栏，最近160条日志保存在本地，可复制或清空。
 网页 F12 Console 输入 CatPop 可查看内容脚本日志。
 后台异常：edge://extensions/ -> CatPop 卡片 -> Service Worker（检查视图）。
 不用为测试修改阈值，可直接手动召唤。若要快速测试自动计时，在 config.js 将 THRESHOLD 改为 5，
